@@ -12,4 +12,4 @@ General info about working with the Robot Operating System (ROS)
 - roslaunch 
 - rosrun
 
-## ROS topics
+## ROS topics&nodes
