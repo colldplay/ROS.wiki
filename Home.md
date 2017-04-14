@@ -16,4 +16,5 @@ General info about working with the Robot Operating System (ROS)
 - _roslaunch_ is for launching multiple ROS nodes either locally or remotely via SSH:
 `roslaunch <package_name> <package_name.launch>`
 - _roscore_ launches core ROS nodes. automatically launched by roslaunch. 
-- _rosrun_ allows to run an executable in ROS packages from anywhere. `rosrun <package_name> <executable>` 
+- _rosrun_ allows to run an executable in ROS packages from anywhere. 
+`rosrun <package_name> <executable>` 
