@@ -2,6 +2,10 @@
 
 General info about working with the Robot Operating System (ROS)
 
+## Basics
+
+- `rosversion -d` -check ROS version currently installed 
+
 ## setup _catkin_ws_ workspace
 
 - `source setup.bash` from `..catkin_ws/devel` to overlay the workspace on top of current ROS environment. _Need to do this everytime before launching the package on every single terminal!_ (tbd if there is a better way)
