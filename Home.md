@@ -9,7 +9,7 @@ General info about working with the Robot Operating System (ROS)
 ## setup _catkin_ws_ workspace
 
 -  Unlimited workspaces can be created. Need to source the catkin environment var from ROS directory before creating a new workspace: `source /opt/ros/kinetic/setup.bash`
--  After running __catkin_make__ `source setup.bash` from `..catkin_ws/devel` to overlay the workspace on top of current ROS environment. _Need to do this everytime before launching the package on every single terminal!_ (tbd if there is a better way)
+-  After running __catkin_make__ `source setup.bash` from `..catkin_ws/devel` to overlay the workspace on top of current environment. _Need to do this everytime before launching the package on every single terminal!_ (tbd if there is a better way)
 - `rosdep install <package>` is used for installing system dependencies required by the package
 
 ## Packages
