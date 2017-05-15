@@ -5,6 +5,7 @@ General info about working with the Robot Operating System (ROS)
 ## Basics
 
 - `rosversion -d` -check ROS version currently installed 
+- `catkin_make` -to build packages. Sometimes the build process can fail due to parallelism which could be disabled with `-j1` option, so `catkin_make -j1`
 
 ## setup _catkin_ws_ workspace
 
