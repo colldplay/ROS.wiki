@@ -22,6 +22,7 @@ General info about working with the Robot Operating System (ROS)
 ## ROS topics&nodes
 ### Topics
 - `rostopic list /topic_name` - lists currently active topics in _topic_name_ branch 
+- `rostopic echo /topic_name` - displays messages published to a topic
 
 ## running ROS package
 
