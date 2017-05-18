@@ -25,8 +25,10 @@ General info about working with the Robot Operating System (ROS)
 - Master Node - contains a lookup table for topics, handles comms between nodes: `roscore`
 
 ### Topics
+
 - `rostopic list /topic_name` - lists currently active topics in _topic_name_ branch 
-- `rostopic echo /topic_name` - displays messages published to a topic
+- `rostopic pub /topic_name std_msgs/String "Hello"` - publish message to ROS topic _topic_name_ of _String_ type _std_msgs/String_
+- `rostopic echo /topic_name` - displays messages published to a topic _topic_name_
 
 ### Services
 
