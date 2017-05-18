@@ -19,10 +19,16 @@ General info about working with the Robot Operating System (ROS)
 - They could alternatively be installed in the ROS _installation directory (/opt/ros/kinetic/share)_: `sudo apt-get install ros-[version]-<package-full-name>`  
 
 
-## ROS topics&nodes
+## ROS nodes, topics and services
+### Nodes
+
+- Master Node - contains a lookup table for topics, handles comms between nodes: `roscore`
+
 ### Topics
 - `rostopic list /topic_name` - lists currently active topics in _topic_name_ branch 
 - `rostopic echo /topic_name` - displays messages published to a topic
+
+### Services
 
 ## running ROS package
 
