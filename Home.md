@@ -26,6 +26,7 @@ General info about working with the Robot Operating System (ROS)
 
 - Master Node - contains a lookup table for topics, handles comms between nodes: `roscore`
 - `rosnode info node_name` - get info about the _node_name_ node
+- `rosnode list` - list active nodes
 
 ### Topics
 
