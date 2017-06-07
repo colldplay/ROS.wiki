@@ -48,7 +48,7 @@ General info about working with the Robot Operating System (ROS)
 `rosrun <package_name> <executable>` 
 
 ## packaging ROS package (dreadful)
-This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool [http://wiki.ros.org/bloom]) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
+This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool (http://wiki.ros.org/bloom)) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
 
 - download .tar archive or upstream repo to configure bloom
 - download release repo
@@ -59,4 +59,4 @@ This is sometimes necessary if the package has not been built for a specific sys
 - if the above is successful build the package!
 
 Packages successfully built so far:
-- [http://wiki.ros.org/opencv3]
+- (http://wiki.ros.org/opencv3)
