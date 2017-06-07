@@ -6,6 +6,7 @@ General info about working with the Robot Operating System (ROS)
 
 - `rosversion -d` -check ROS version currently installed 
 - `catkin_make` -to build packages. Sometimes the build process can fail due to parallelism which could be disabled with `-j1` option, so `catkin_make -j1`
+- make sure to __install/update__ bootstrap dependencies: `sudo apt-get install python-rosdep python-rosinstall-generator python-wstool python-rosinstall build-essential`
 
 ## setup _catkin_ws_ workspace
 
