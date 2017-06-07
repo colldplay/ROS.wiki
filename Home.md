@@ -46,3 +46,14 @@ General info about working with the Robot Operating System (ROS)
 - _roscore_ launches master ROS node. Automatically launched by roslaunch. 
 - _rosrun_ allows to run an executable in ROS packages from anywhere. 
 `rosrun <package_name> <executable>` 
+
+## packaging ROS package (dreadful)
+This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool (http://wiki.ros.org/bloom)) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
+
+- download .tar archive or upstream repo to configure bloom
+- download release repo
+- check the tracks.yaml file for release configuration 
+- git-bloom-release <ros_distro>
+- push the generated local copy to git
+- clone from git to the destination folder
+- if the above is successful build the package!
