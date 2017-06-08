@@ -18,7 +18,8 @@ General info about working with the Robot Operating System (ROS)
 ## Packages
 
 - ROS packages cloned from git or otherwise need to be put in `catkin_ws/src`
-- They could alternatively be installed in the ROS installation directory __/opt/ros/kinetic__: `sudo apt-get install ros-[version]-<package-full-name>` 
+- They could alternatively be installed in the ROS installation directory __/opt/ros/kinetic__: 
+```sudo apt-get install ros-[version]-<package-full-name>``` 
 - check package dependencies directly: `rosdep what-needs <package-full-name>` 
 - run `catkin_make` to build all packages
 - run `catkin_make --pkg [package_name]` to build only specific packages
