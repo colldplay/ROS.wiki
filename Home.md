@@ -21,6 +21,7 @@ General info about working with the Robot Operating System (ROS)
 - check package dependencies directly: `rosdep what-needs <package-full-name>` 
 - run `catkin_make` to build all packages
 - run `catkin_make --pkg [package_name]` to build only specific packages
+- check if the package is installed `rospack find [package_name]`
  
 
 
