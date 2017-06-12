@@ -52,7 +52,15 @@ General info about working with the Robot Operating System (ROS)
 
 ## running ROS across multiple machines
 
-- one master needs to be running for all nodes to communicate, set in on the main machine(master): export ROS_MASTER_URI=http://[master_name]:11311 
+- set the _hostname_ for the _master_ machine: `export ROS_HOSTNAME=[host_name] 
+- one master needs to be running for all nodes to communicate, set in on the main machine(_master_): `export ROS_MASTER_URI=http://localhost:11311`
+- set the same ROS_MASTER_URI address on the _slave_ machine (the one who is publishing to rostopic)
+- set the hostname for the _slave_ machine: `export ROS_HOSTNAME=[host_name] 
+
+- launch _roscore_ on the master _machine_
+- launch node on the _slave_ machine
+- launch a node on the _master_machine that subscribes to a topic published by _slave_  
+
 
 ## packaging ROS package (dreadful)
 This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool (http://wiki.ros.org/bloom)) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
