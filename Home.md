@@ -50,6 +50,10 @@ General info about working with the Robot Operating System (ROS)
 - _rosrun_ allows to run an executable in ROS packages from anywhere. 
 `rosrun <package_name> <executable>` 
 
+## running ROS across multiple machines
+
+- one master needs to be running for all nodes  
+
 ## packaging ROS package (dreadful)
 This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool (http://wiki.ros.org/bloom)) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
 
