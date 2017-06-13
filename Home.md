@@ -36,9 +36,9 @@ General info about working with the Robot Operating System (ROS)
 
 ### Topics
 
-- `rostopic list /topic_name` - lists currently active topics in _topic_name_ branch 
-- `rostopic pub /topic_name std_msgs/String "Hello"` - publish message to ROS topic _topic_name_ of _String_ type _std_msgs/String_
-- `rostopic echo /topic_name` - displays messages published to a topic _topic_name_
+- `rostopic list [/topic_name]` - lists currently active topics in _topic_name_ branch 
+- `rostopic pub [/topic_name std_msgs/String "Hello"]` - publish message to ROS topic _topic_name_ of _String_ type _std_msgs/String_
+- `rostopic echo [/topic_name]` - displays messages published to a topic _topic_name_. Good for debugging.
 
 ### Services
 
@@ -60,7 +60,20 @@ General info about working with the Robot Operating System (ROS)
 
 - launch _roscore_ on the master _machine_
 - launch node on the _slave_ machine
-- launch a node on the _master_machine that subscribes to a topic published by _slave_  
+- launch a node on the _master_machine that subscribes to a topic published by _slave_ 
+
+## Writing launch files
+ROS _launchfile_ example:
+
+``` xml
+
+<launch>
+<node type="raspicam_node" >
+
+   <param name="camera_info_url" />
+</node>
+</launch>
+```
 
 
 ## packaging ROS package (dreadful)
