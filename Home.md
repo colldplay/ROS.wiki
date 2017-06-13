@@ -53,6 +53,7 @@ General info about working with the Robot Operating System (ROS)
 ## running ROS across multiple machines
 
 - set the _hostname_ for the _master_ machine: `export ROS_HOSTNAME=[host_name] 
+- you can view the current _hostame_ by typing: `echo $ROS_HOSTNAME` 
 - one master needs to be running for all nodes to communicate, set in on the main machine(_master_): `export ROS_MASTER_URI=http://localhost:11311`
 - set the same ROS_MASTER_URI address on the _slave_ machine (the one who is publishing to rostopic)
 - set the hostname for the _slave_ machine: `export ROS_HOSTNAME=[host_name] 
