@@ -63,6 +63,7 @@ General info about working with the Robot Operating System (ROS)
 - launch a node on the _master_machine that subscribes to a topic published by _slave_ 
 
 ## Writing launch files
+Launchfiles are useful to run multiple nodes and configurations. More info on formatting on (http://wiki.ros.org/roslaunch/XML)  
 ROS _launchfile_ example:
 
 ``` xml
