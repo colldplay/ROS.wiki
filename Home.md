@@ -68,11 +68,31 @@ ROS _launchfile_ example:
 ``` xml
 
 <launch>
-<node type="raspicam_node" >
+  <!--Launch rosbag to record video stream -->
+  <arg name="topic1" default="/raspicam_node/camera_info" />
+  <arg name="topic2" default="/raspicam_node/image/compressed" />
+  <arg name="dir" default="/home/pi3/bagfiles/Test_06-15-2017/" />
+  <!-- set max record duration -->
+  <arg name="duration" default="120" />
 
-   <param name="camera_info_url" />
-</node>
+  <node type="record" pkg="rosbag" name="recorder" output="screen" args="-o$(arg dir) --duration=$(a$
+
+  </node>
+
+  <!--Launch the camera node @VGA resolution -->
+  <node type="raspicam_node" pkg="raspicam_node" name="raspicam_node" output="screen">
+
+    <param name="camera_info_url" value="package://raspicam_node/camera_info/camerav2_VGA.yaml"/>
+    <param name="width" value="640"/>
+    <param name="height" value="480"/>
+    <param name="framerate" value="90"/>
+
+    <param name="camera_frame_id" value="raspicam"/>
+
+  </node>
+
 </launch>
+
 ```
 
 
