@@ -59,6 +59,8 @@ General info about working with the Robot Operating System (ROS)
 - set the same ROS_MASTER_URI address on the _slave_ machine (the one who is publishing to rostopic)
 - set the hostname for the _slave_ machine: `export ROS_HOSTNAME=[host_name] 
 
+- if running _roscore_ outputs an error _Coudn't find an AF_NET for_ set the ROS_IP for _master_ and slave machines according to their physical IPs: `export ROS_IP=[master_ip/slave_ip]`
+
 - launch _roscore_ on the master _machine_
 - launch node on the _slave_ machine
 - launch a node on the _master_machine that subscribes to a topic published by _slave_ 
