@@ -79,7 +79,7 @@ ROS _launchfile_ example:
   <!-- set max record duration -->
   <arg name="duration" default="120" />
 
-  <node type="record" pkg="rosbag" name="recorder" output="screen" args="-o$(arg dir) --duration=$(a$
+  <node type="record" pkg="rosbag" name="recorder" output="screen" args="-o$(arg dir) --duration=$(arg duration) $(arg topic1) $(arg topic2)" >
 
   </node>
 
