@@ -35,6 +35,10 @@ General info about working with the Robot Operating System (ROS)
 - `rosnode info node_name` - get info about the _node_name_ node
 - `rosnode list` - list active nodes
 
+#### Node parameters
+- `rosparam get [param_name]` -get ROS parameter
+- `rosparam list` - list all ROS parameters
+
 ### Topics
 
 - `rostopic list [/topic_name]` - lists currently active topics in _topic_name_ branch 
