@@ -46,6 +46,7 @@ General info about working with the Robot Operating System (ROS)
 - `rostopic echo [/topic_name]` - displays messages published to a topic _topic_name_. Good for debugging.
 
 ### Services
+Services implement a _request/reply_ communications model
 
 ## running ROS package
 
