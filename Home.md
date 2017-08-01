@@ -22,6 +22,7 @@ General info about working with the Robot Operating System (ROS)
 - They could alternatively be installed in the ROS installation directory __/opt/ros/kinetic__: 
 `sudo apt-get install ros-[version]-<package-full-name>` 
 - check package dependencies directly: `rosdep what-needs <package-full-name>` 
+- update dependency list: `rosdep update` 
 - run `catkin_make` to build all packages
 - run `catkin_make --pkg [package_name]` to build only specific packages
 - check if the package is installed `rospack find [package_name]`
