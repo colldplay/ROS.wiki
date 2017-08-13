@@ -104,6 +104,9 @@ ROS _launchfile_ example:
 </launch>
 
 ```
+## roscpp
+
+Build settings: `g++ -Wall -c "%f" -I/opt/ros/kinetic/include -L/opt/ros/kinetic/lib -Wl,-rpath,/opt/ros/kinetic/lib -lroscpp -lrosconsole -lrostime -lm -std=c++11`
 
 
 ## packaging ROS package (dreadful)
