@@ -116,7 +116,7 @@ http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
 
 ## roscpp
 
-- class methods as (callbacks (http://wiki.ros.org/roscpp_tutorials/Tutorials/UsingClassMethodsAsCallbacks))
+- class methods as [callbacks](http://wiki.ros.org/roscpp_tutorials/Tutorials/UsingClassMethodsAsCallbacks)
 
 
 ## packaging ROS package (dreadfull)
