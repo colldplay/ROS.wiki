@@ -114,6 +114,10 @@ http://wiki.ros.org/ROS/Tutorials/CreatingPackage
 Tutorial:
 http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
 
+## roscpp
+
+- class methods as (callbacks (http://wiki.ros.org/roscpp_tutorials/Tutorials/UsingClassMethodsAsCallbacks))
+
 
 ## packaging ROS package (dreadfull)
 This is sometimes necessary if the package has not been built for a specific system (debian jessie, etc). This requires __bloom__ (a release autotool (http://wiki.ros.org/bloom)) to release the package into upstream repository _(git)_ and generate platform specific artifacts The procedure is the following:
