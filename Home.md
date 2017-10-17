@@ -57,6 +57,12 @@ Services implement a _request/reply_ communications model
 - _rosrun_ allows to run an executable in ROS packages from anywhere. 
 `rosrun <package_name> <executable>` 
 
+## rqt
+awesome package for data capture and processing.
+- sometimes it doesn't launch. Remove the _~/.config/ros.org/rqt_gui.ini_ file
+-
+-
+
 ## running ROS across multiple machines
 
 - set the _hostname_ for the _master_ machine: `export ROS_HOSTNAME=[host_name] 
