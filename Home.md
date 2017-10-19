@@ -58,7 +58,7 @@ Services implement a _request/reply_ communications model
 `rosrun <package_name> <executable>` 
 
 ## rqt
-awesome package for data capture and processing.
+Awesome package for data capture, viewing and processing.
 - make sure that plugins are actually installed: `sudo apt-get install ros-kinetic-rqt-robot-plugins` 
 - sometimes it doesn't launch. Remove the _~/.config/ros.org/rqt_gui.ini_ file
 - rqt --force-discover
