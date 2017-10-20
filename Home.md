@@ -59,7 +59,7 @@ Services implement a _request/reply_ communications model
 
 ## rqt
 Awesome package for data capture, viewing and processing.
-- make sure that plugins are actually installed: `sudo apt-get install ros-kinetic-rqt-robot-plugins` 
+- make sure that plugins are actually installed: `sudo apt-get install ros-kinetic-rqt-robot-plugins` and `sudo apt-get install ros-<distro>-rqt-common-plugins`
 - sometimes it doesn't launch. Remove the _~/.config/ros.org/rqt_gui.ini_ file
 - If none of the above helps try `rqt --force-discover`
 -
